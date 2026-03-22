@@ -169,7 +169,7 @@ button:hover {
                 const data = await res.json();
                 renderWeather(data);
 
-                saveHistory(data.name);   // optional but nice
+                saveHistory(data.name);   
                 showHistory();
             });
         }
